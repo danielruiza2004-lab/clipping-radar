@@ -1,0 +1,356 @@
+{
+  "generated_at": "2026-12-03T05:53:21.237517+00:00",
+  "since": "2026-12-01T23:53:21.237517+00:00",
+  "vods": [
+    {
+      "channel": "illojuan",
+      "display_name": "IlloJuan",
+      "lang": "es",
+      "vod_id": "2947224361",
+      "vod_url": "https://www.twitch.tv/videos/2947224361",
+      "title": "TRANQUILOS 🖐🏻 ESTABA DEPORTADO 🥀 EN MARRUECOS 🙏🏻 - Grand Theft Auto VI #8",
+      "game": "Grand Theft Auto VI",
+      "created_at": "2026-12-02T17:26:07Z",
+      "length_seconds": 29970,
+      "length_hms": "8:19:30",
+      "gta_ranges": [
+        {
+          "start_hms": "0:00:00",
+          "end_hms": "8:19:30"
+        }
+      ],
+      "chat_peaks": [
+        {
+          "start": 23905,
+          "end": 23948,
+          "peak": 23930,
+          "peak_hms": "6:38:50",
+          "laugh_ratio": 0.47,
+          "start_hms": "6:38:25",
+          "end_hms": "6:39:08",
+          "score": 9.66,
+          "type": "risa",
+          "msgs_per_10s": 100,
+          "chat_sample": [
+            "jajajajajajajaajajajajajaa",
+            "Bro",
+            "LOL",
+            "KEKJAJJAJAJAJAJA",
+            "JAJAUJAJA",
+            "que diga luici il conto por favor",
+            "JAJAJAJAJAJ",
+            "bro... damn",
+            "JAKAJAKAJAKSJS",
+            "KEK",
+            "LOL",
+            "Cinema"
+          ]
+        },
+        {
+          "start": 26575,
+          "end": 26618,
+          "peak": 26600,
+          "peak_hms": "7:23:20",
+          "laugh_ratio": 0.15,
+          "start_hms": "7:22:55",
+          "end_hms": "7:23:38",
+          "score": 7.72,
+          "type": "risa",
+          "msgs_per_10s": 101,
+          "chat_sample": [
+            "Jajajajaja L",
+            "@m0nkeyselfie KEKU",
+            "L ͏",
+            "KEK",
+            "L",
+            "Jajajaja",
+            "L",
+            "L",
+            "Impajeable",
+            "13 años",
+            "GOTY",
+            "KEK"
+          ]
+        },
+        {
+          "start": 26765,
+          "end": 26808,
+          "peak": 26790,
+          "peak_hms": "7:26:30",
+          "laugh_ratio": 0.0,
+          "start_hms": "7:26:05",
+          "end_hms": "7:26:48",
+          "score": 9.77,
+          "type": "hype",
+          "msgs_per_10s": 54,
+          "chat_sample": [
+            "jsjsjssjsjsssjsj",
+            "datazo",
+            "W",
+            "Drake como siempre",
+            "W",
+            "W",
+            "W",
+            "Q",
+            "W",
+            "W se ha redimido con este",
+            "w",
+            "W"
+          ]
+        },
+        {
+          "start": 27585,
+          "end": 27628,
+          "peak": 27610,
+          "peak_hms": "7:40:10",
+          "laugh_ratio": 0.45,
+          "start_hms": "7:39:45",
+          "end_hms": "7:40:28",
+          "score": 8.51,
+          "type": "risa",
+          "msgs_per_10s": 85,
+          "chat_sample": [
+            "LOL",
+            "KEK",
+            "KEK",
+            "@darkness_edge996 se lo gasto en el tacon lanzando billetes a las bailarinas",
+            "KEK  ͏",
+            "LOL",
+            "LMFAO  ͏",
+            "KEK",
+            "KEK KEK KEK",
+            "KEK",
+            "KEK",
+            "pero corre bien"
+          ]
+        },
+        {
+          "start": 27825,
+          "end": 27868,
+          "peak": 27850,
+          "peak_hms": "7:44:10",
+          "laugh_ratio": 0.44,
+          "start_hms": "7:43:45",
+          "end_hms": "7:44:28",
+          "score": 8.19,
+          "type": "risa",
+          "msgs_per_10s": 93,
+          "chat_sample": [
+            "JAKAJAKAJAKA",
+            "NOOOO",
+            "Kjsadjkas",
+            "KLASAJSKAJSA",
+            "LOL",
+            "LOL",
+            "Tenias nitro al L3!",
+            "LMFAO",
+            "KEK",
+            "Pffttt  ͏",
+            "LL",
+            "LOL"
+          ]
+        },
+        {
+          "start": 28015,
+          "end": 28058,
+          "peak": 28040,
+          "peak_hms": "7:47:20",
+          "laugh_ratio": 0.53,
+          "start_hms": "7:46:55",
+          "end_hms": "7:47:38",
+          "score": 9.85,
+          "type": "risa",
+          "msgs_per_10s": 78,
+          "chat_sample": [
+            "JADJASJDSA",
+            "LOL",
+            "JKSDHAJKSADHKJASD",
+            "JJAJAJJAAJJA",
+            "JAJAJAJAJAJAJAJJAJA",
+            "jajajajajajajajajaj",
+            "LOL",
+            "KEK",
+            "Sisi",
+            "loll",
+            "LOL",
+            "JAJAJAJAJAJAJAJAJAJAJAJAA"
+          ]
+        },
+        {
+          "start": 28395,
+          "end": 28438,
+          "peak": 28420,
+          "peak_hms": "7:53:40",
+          "laugh_ratio": 0.44,
+          "start_hms": "7:53:15",
+          "end_hms": "7:53:58",
+          "score": 10.71,
+          "type": "risa",
+          "msgs_per_10s": 102,
+          "chat_sample": [
+            "JAJAJAJAJAJAAJAJAJAJAJAJA",
+            "KJXHKJDSHFJD",
+            "jajjajajaja",
+            "KEK JKSKJDJKSD",
+            "ajajjaja",
+            "JSAJASJSAJSAJSAJ PECHEADA HISTORICA",
+            "LMFAO",
+            "LOL",
+            "AJKJAKSJ",
+            "casi",
+            "otro dia",
+            "KEK"
+          ]
+        },
+        {
+          "start": 29905,
+          "end": 29948,
+          "peak": 29930,
+          "peak_hms": "8:18:50",
+          "laugh_ratio": 0.06,
+          "start_hms": "8:18:25",
+          "end_hms": "8:19:08",
+          "score": 9.12,
+          "type": "hype",
+          "msgs_per_10s": 102,
+          "chat_sample": [
+            "dios mio",
+            "W",
+            "W rusheada",
+            "rusheados",
+            "illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanAyyps illojuanKEKW illojuanKEKW illojuanKEKW",
+            "W",
+            "RUSHEADON",
+            "RUSHEADAA",
+            "hay eventos que no salen cuando vas en pareja",
+            "LETSGO ͏",
+            "W",
+            "LETSGO"
+          ]
+        }
+      ],
+      "viewer_clips": [
+        {
+          "title": "VOY",
+          "views": 2336,
+          "vod_offset": 14280,
+          "vod_offset_hms": "3:58:00",
+          "duration": 11.3,
+          "url": "https://www.twitch.tv/illojuan/clip/TubularFragileCourgetteKeepo-zSl_OCyUVWfYAe6B"
+        },
+        {
+          "title": "scarface",
+          "views": 546,
+          "vod_offset": 22602,
+          "vod_offset_hms": "6:16:42",
+          "duration": 26.2,
+          "url": "https://www.twitch.tv/illojuan/clip/ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C"
+        },
+        {
+          "title": "pelicano",
+          "views": 326,
+          "vod_offset": 11436,
+          "vod_offset_hms": "3:10:36",
+          "duration": 10.9,
+          "url": "https://www.twitch.tv/illojuan/clip/JoyousTsundereLobsterNotLikeThis-_sZqtrO4dOHLlE2D"
+        },
+        {
+          "title": "gore D:",
+          "views": 282,
+          "vod_offset": 29474,
+          "vod_offset_hms": "8:11:14",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/CovertSquareJackalJonCarnage-Ci6XY7eKo7jlrzgo"
+        },
+        {
+          "title": "La mirada de los mil culos",
+          "views": 236,
+          "vod_offset": 13387,
+          "vod_offset_hms": "3:43:07",
+          "duration": 13.3,
+          "url": "https://www.twitch.tv/illojuan/clip/ProudBoringWitchMoreCowbell-lK3TzzNhZeUkmBJq"
+        },
+        {
+          "title": ":P",
+          "views": 190,
+          "vod_offset": 551,
+          "vod_offset_hms": "0:09:11",
+          "duration": 8.5,
+          "url": "https://www.twitch.tv/illojuan/clip/PluckyEntertainingZebraSuperVinlin-HOoqqSw3ksgAobiP"
+        },
+        {
+          "title": "Handicap canallesco y cinico",
+          "views": 187,
+          "vod_offset": 28044,
+          "vod_offset_hms": "7:47:24",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/DeadClumsyTortoiseFreakinStinkin-PIvwphHsqklmbir6"
+        },
+        {
+          "title": "inpajeable",
+          "views": 155,
+          "vod_offset": 6515,
+          "vod_offset_hms": "1:48:35",
+          "duration": 43.3,
+          "url": "https://www.twitch.tv/illojuan/clip/FrigidWittyArtichokeEagleEye-953VynM7X3-mo70z"
+        },
+        {
+          "title": "Cochazo",
+          "views": 147,
+          "vod_offset": 11621,
+          "vod_offset_hms": "3:13:41",
+          "duration": 9.5,
+          "url": "https://www.twitch.tv/illojuan/clip/AbstemiousInquisitiveAsteriskDatSheffy-2X5tMZQLUY4w969f"
+        },
+        {
+          "title": "me encanta",
+          "views": 122,
+          "vod_offset": 22324,
+          "vod_offset_hms": "6:12:04",
+          "duration": 5.9,
+          "url": "https://www.twitch.tv/illojuan/clip/DifficultMagnificentBaconCclamChamp-gaxE7GJb_oV9kwfS"
+        },
+        {
+          "title": "pin pam",
+          "views": 118,
+          "vod_offset": 7932,
+          "vod_offset_hms": "2:12:12",
+          "duration": 5,
+          "url": "https://www.twitch.tv/illojuan/clip/CorrectStupidPandaSMOrc-8eJ3OQDn6XmYRWKd"
+        },
+        {
+          "title": "el quierev",
+          "views": 112,
+          "vod_offset": 9884,
+          "vod_offset_hms": "2:44:44",
+          "duration": 26.2,
+          "url": "https://www.twitch.tv/illojuan/clip/PrettiestHyperChickenKeyboardCat-Y4lgruv22l_pgLJh"
+        },
+        {
+          "title": "jason tranqui",
+          "views": 111,
+          "vod_offset": 14375,
+          "vod_offset_hms": "3:59:35",
+          "duration": 23,
+          "url": "https://www.twitch.tv/illojuan/clip/BovineCrypticPeanutPrimeMe-V7Q5mCh_TKmy-nsQ"
+        },
+        {
+          "title": "no lo quiero matar",
+          "views": 104,
+          "vod_offset": 21737,
+          "vod_offset_hms": "6:02:17",
+          "duration": 6.9,
+          "url": "https://www.twitch.tv/illojuan/clip/TubularUnsightlyCheeseWTRuck-pcjwNHRhMNUNEA7D"
+        },
+        {
+          "title": "pelícano!!",
+          "views": 99,
+          "vod_offset": 11431,
+          "vod_offset_hms": "3:10:31",
+          "duration": 5.2,
+          "url": "https://www.twitch.tv/illojuan/clip/LongTrappedLettucePRChase-Cgj6OgvDRs4Duxaw"
+        }
+      ]
+    }
+  ]
+}
