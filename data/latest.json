@@ -1,5 +1,356 @@
 {
-  "generated_at": "2026-12-05T04:34:52.582873+00:00",
-  "since": "2026-12-03T22:34:52.582873+00:00",
-  "vods": []
+  "generated_at": "2026-12-06T04:36:41.239002+00:00",
+  "since": "2026-12-04T22:36:41.239002+00:00",
+  "vods": [
+    {
+      "channel": "illojuan",
+      "display_name": "IlloJuan",
+      "lang": "es",
+      "vod_id": "2950164014",
+      "vod_url": "https://www.twitch.tv/videos/2950164014",
+      "title": "39% DE PROGRESO 🔥 CON DOS COJONAZOS 🦍 LOS DESAPARECIDOS 👨‍👨‍👧 SPEEDRUN 🏃🏻‍♂️ - Grand Theft Auto VI #9",
+      "game": "Grand Theft Auto VI",
+      "created_at": "2026-12-05T18:15:37Z",
+      "length_seconds": 26220,
+      "length_hms": "7:17:00",
+      "gta_ranges": [
+        {
+          "start_hms": "0:00:00",
+          "end_hms": "7:17:00"
+        }
+      ],
+      "chat_peaks": [
+        {
+          "start": 8895,
+          "end": 8938,
+          "peak": 8920,
+          "peak_hms": "2:28:40",
+          "laugh_ratio": 0.07,
+          "start_hms": "2:28:15",
+          "end_hms": "2:28:58",
+          "score": 8.8,
+          "type": "hype",
+          "msgs_per_10s": 87,
+          "chat_sample": [
+            "o7",
+            "o7 ͏",
+            "o7",
+            "o7",
+            "o7",
+            "MatixoZ_ watched 15 consecutive streams and sparked a watch streak! ",
+            "Rip",
+            "NOOOOOO",
+            "AHAHHAHAHA",
+            "o7",
+            "o7",
+            "o7"
+          ]
+        },
+        {
+          "start": 9475,
+          "end": 9518,
+          "peak": 9500,
+          "peak_hms": "2:38:20",
+          "laugh_ratio": 0.33,
+          "start_hms": "2:37:55",
+          "end_hms": "2:38:38",
+          "score": 10.12,
+          "type": "risa",
+          "msgs_per_10s": 107,
+          "chat_sample": [
+            "JAJAJAJAJAJAA",
+            "-5k LMFAO",
+            "hostia puta jajjaa",
+            "rozar ahora es mandarlos a shit xd",
+            "liadón",
+            "ASKJSAJKSJAKJSKA",
+            "o7",
+            "LOL",
+            "o7",
+            "Pffttt  ͏",
+            "o7",
+            "CTM"
+          ]
+        },
+        {
+          "start": 10845,
+          "end": 10888,
+          "peak": 10870,
+          "peak_hms": "3:01:10",
+          "laugh_ratio": 0.35,
+          "start_hms": "3:00:45",
+          "end_hms": "3:01:28",
+          "score": 8.5,
+          "type": "risa",
+          "msgs_per_10s": 86,
+          "chat_sample": [
+            "ay noo",
+            "huh",
+            "asdlkkaslñ",
+            "jsajajajajajajaja",
+            "LOL",
+            "KEK KEK",
+            "el apocolipsis",
+            "Referencia a peru",
+            "jjsjasjajas",
+            "JAJAJAJAJAJAJAJAAJ",
+            "HUH",
+            "asjasjkasjkas"
+          ]
+        },
+        {
+          "start": 11315,
+          "end": 11358,
+          "peak": 11340,
+          "peak_hms": "3:09:00",
+          "laugh_ratio": 0.94,
+          "start_hms": "3:08:35",
+          "end_hms": "3:09:18",
+          "score": 13.83,
+          "type": "risa",
+          "msgs_per_10s": 63,
+          "chat_sample": [
+            "xD",
+            "como venga la poli tienes 3 estrellas xd",
+            "xd",
+            "xD",
+            "xD",
+            "xD",
+            "el coche que robaste era suyo",
+            "xd",
+            "xd",
+            "xd",
+            "pregunta seria por que no veo los emotes que suele usar el chat",
+            "XD"
+          ]
+        },
+        {
+          "start": 14035,
+          "end": 14078,
+          "peak": 14060,
+          "peak_hms": "3:54:20",
+          "laugh_ratio": 0.44,
+          "start_hms": "3:53:55",
+          "end_hms": "3:54:38",
+          "score": 8.3,
+          "type": "risa",
+          "msgs_per_10s": 87,
+          "chat_sample": [
+            "KEK ͏",
+            "LOL",
+            "LOL",
+            "KEK",
+            "KEKI",
+            "KEK",
+            "Parece el de toy story",
+            "lo nerfearon por el bien de la trama",
+            "KEK",
+            "Guapo",
+            "LOL",
+            "LKJKASDDKJAS"
+          ]
+        },
+        {
+          "start": 23545,
+          "end": 23588,
+          "peak": 23570,
+          "peak_hms": "6:32:50",
+          "laugh_ratio": 0.45,
+          "start_hms": "6:32:25",
+          "end_hms": "6:33:08",
+          "score": 10.15,
+          "type": "risa",
+          "msgs_per_10s": 71,
+          "chat_sample": [
+            "Qué puto cochazo juan",
+            "LOL",
+            "KEK ͏",
+            "LMFAO",
+            "KEKç",
+            "KEK",
+            "JAJAJAJAJAJAAJJA",
+            "xd",
+            "LOL",
+            "KEK",
+            "KEK",
+            "LOL"
+          ]
+        },
+        {
+          "start": 23855,
+          "end": 23898,
+          "peak": 23880,
+          "peak_hms": "6:38:00",
+          "laugh_ratio": 0.29,
+          "start_hms": "6:37:35",
+          "end_hms": "6:38:18",
+          "score": 11.88,
+          "type": "risa",
+          "msgs_per_10s": 85,
+          "chat_sample": [
+            "Jaajjajajajajajajjajaja",
+            "En loa huevos, idiota",
+            "jajajajaja xDD",
+            "jajajaja",
+            "illojuanKEKW",
+            "XD",
+            "Xdxd",
+            "Ni yo entendí",
+            "o7",
+            "troleadon",
+            "JAJAJAJAJJAA",
+            "o7"
+          ]
+        },
+        {
+          "start": 24835,
+          "end": 24878,
+          "peak": 24860,
+          "peak_hms": "6:54:20",
+          "laugh_ratio": 0.28,
+          "start_hms": "6:53:55",
+          "end_hms": "6:54:38",
+          "score": 9.34,
+          "type": "risa",
+          "msgs_per_10s": 87,
+          "chat_sample": [
+            "LOL",
+            "Jajajjjajajaja",
+            "con c",
+            "Ajajjajaaj",
+            "AJAJAJAJ",
+            "hasta el mapa te lo marco",
+            "@paancho_1 LOL",
+            "streamer promedio xD",
+            "JAJAJAJJA",
+            "MIRA EL MAPA PÓR DIOS",
+            "KEK",
+            "enzerio"
+          ]
+        }
+      ],
+      "viewer_clips": [
+        {
+          "title": "LUCÍA",
+          "views": 1099,
+          "vod_offset": 11855,
+          "vod_offset_hms": "3:17:35",
+          "duration": 6,
+          "url": "https://www.twitch.tv/illojuan/clip/AbnegatePlainCakeThunBeast-j3MTfQwFp6s4RhU_"
+        },
+        {
+          "title": "carrerón",
+          "views": 376,
+          "vod_offset": 9475,
+          "vod_offset_hms": "2:37:55",
+          "duration": 44.9,
+          "url": "https://www.twitch.tv/illojuan/clip/SuaveCreativeAlpacaAMPEnergy-AMadxm1G2jo4ybbw"
+        },
+        {
+          "title": "jason nurmagomedov",
+          "views": 215,
+          "vod_offset": 7544,
+          "vod_offset_hms": "2:05:44",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/MiniatureDignifiedScorpionHeyGuys-bLySj-EJgjKoRhd6"
+        },
+        {
+          "title": "Timing timidin?",
+          "views": 146,
+          "vod_offset": 11928,
+          "vod_offset_hms": "3:18:48",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/CloudyMiniatureNightingaleChocolateRain-EZEnRpkKqoh_lHxB"
+        },
+        {
+          "title": "holaa",
+          "views": 93,
+          "vod_offset": 15903,
+          "vod_offset_hms": "4:25:03",
+          "duration": 6.9,
+          "url": "https://www.twitch.tv/illojuan/clip/DirtySucculentElephantPastaThat-RaVAZCsqtcim7ixY"
+        },
+        {
+          "title": "???",
+          "views": 87,
+          "vod_offset": 16286,
+          "vod_offset_hms": "4:31:26",
+          "duration": 20.6,
+          "url": "https://www.twitch.tv/illojuan/clip/ViscousSlipperyKoupreyRitzMitz-hQaofixFB3pRMGZ3"
+        },
+        {
+          "title": "oops",
+          "views": 74,
+          "vod_offset": 15672,
+          "vod_offset_hms": "4:21:12",
+          "duration": 8.4,
+          "url": "https://www.twitch.tv/illojuan/clip/KawaiiBigCheeseChefFrank-YJPqJrLsQfDDfY-l"
+        },
+        {
+          "title": "Tremenda Radio",
+          "views": 68,
+          "vod_offset": 10894,
+          "vod_offset_hms": "3:01:34",
+          "duration": 60,
+          "url": "https://www.twitch.tv/illojuan/clip/HonestPowerfulCrocodileTTours-VhelNEOGTdmAESYL"
+        },
+        {
+          "title": "huh?",
+          "views": 55,
+          "vod_offset": 2324,
+          "vod_offset_hms": "0:38:44",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/ArborealSpoopyHedgehogBigBrother-IzwdpuXNt-PHcPvJ"
+        },
+        {
+          "title": "porfin agarra la pala",
+          "views": 44,
+          "vod_offset": 7354,
+          "vod_offset_hms": "2:02:34",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/FurtivePleasantHorsePoooound-m6ww0cdG244LsfFn"
+        },
+        {
+          "title": "no se respeta al peaton",
+          "views": 32,
+          "vod_offset": 17670,
+          "vod_offset_hms": "4:54:30",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/BlightedMushySandstormSmoocherZ-bVNJyENKpv8RKTTc"
+        },
+        {
+          "title": "bait",
+          "views": 27,
+          "vod_offset": 17758,
+          "vod_offset_hms": "4:55:58",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/HandsomeAwkwardStarAliens-cXjQUfZ2kKxEkfNK"
+        },
+        {
+          "title": "Esto es coña ?",
+          "views": 24,
+          "vod_offset": 9850,
+          "vod_offset_hms": "2:44:10",
+          "duration": 28.4,
+          "url": "https://www.twitch.tv/illojuan/clip/TolerantCulturedSpindleBatChest-VlkGfPQvPXtntL-9"
+        },
+        {
+          "title": "nenazo",
+          "views": 20,
+          "vod_offset": 2126,
+          "vod_offset_hms": "0:35:26",
+          "duration": 12.7,
+          "url": "https://www.twitch.tv/illojuan/clip/PoorYawningAlmondRuleFive-TIemZCO8jQ7JZ-3M"
+        },
+        {
+          "title": "yo soy de rosario",
+          "views": 12,
+          "vod_offset": 2192,
+          "vod_offset_hms": "0:36:32",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/InterestingTangibleLaptopAMPTropPunch-vlklACpWJM36OEHR"
+        }
+      ]
+    }
+  ]
 }
