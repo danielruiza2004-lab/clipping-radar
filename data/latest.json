@@ -1,5 +1,356 @@
 {
-  "generated_at": "2026-12-17T10:25:34.849758+00:00",
-  "since": "2026-12-16T04:25:34.849758+00:00",
-  "vods": []
+  "generated_at": "2026-12-18T09:58:53.203594+00:00",
+  "since": "2026-12-17T03:58:53.203594+00:00",
+  "vods": [
+    {
+      "channel": "illojuan",
+      "display_name": "IlloJuan",
+      "lang": "es",
+      "vod_id": "2961347166",
+      "vod_url": "https://www.twitch.tv/videos/2961347166",
+      "title": "RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12",
+      "game": "Grand Theft Auto VI",
+      "created_at": "2026-12-17T17:02:21Z",
+      "length_seconds": 32150,
+      "length_hms": "8:55:50",
+      "gta_ranges": [
+        {
+          "start_hms": "0:00:00",
+          "end_hms": "8:55:50"
+        }
+      ],
+      "chat_peaks": [
+        {
+          "start": 7405,
+          "end": 7448,
+          "peak": 7430,
+          "peak_hms": "2:03:50",
+          "laugh_ratio": 0.0,
+          "start_hms": "2:03:25",
+          "end_hms": "2:04:08",
+          "score": 9.35,
+          "type": "hype",
+          "msgs_per_10s": 97,
+          "chat_sample": [
+            "230 del papa y 20 de ella",
+            "Que bonitoo",
+            "W",
+            "Drake",
+            "W",
+            "W",
+            "Clap",
+            "W emma",
+            "Drake",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "start": 13555,
+          "end": 13598,
+          "peak": 13580,
+          "peak_hms": "3:46:20",
+          "laugh_ratio": 0.37,
+          "start_hms": "3:45:55",
+          "end_hms": "3:46:38",
+          "score": 11.9,
+          "type": "risa",
+          "msgs_per_10s": 95,
+          "chat_sample": [
+            "KEK",
+            "?",
+            "KEK",
+            "KEK",
+            "LOL",
+            "HABLA CON EL DE AHI",
+            "JAJAJAJAJ",
+            "LOL",
+            "niño ponte el casco",
+            "LOL",
+            "Para en la plaza esa",
+            "KEK"
+          ]
+        },
+        {
+          "start": 15275,
+          "end": 15318,
+          "peak": 15300,
+          "peak_hms": "4:15:00",
+          "laugh_ratio": 0.02,
+          "start_hms": "4:14:35",
+          "end_hms": "4:15:18",
+          "score": 9.93,
+          "type": "hype",
+          "msgs_per_10s": 81,
+          "chat_sample": [
+            "Pues chad, no ?",
+            "W",
+            "jajaajajajaj",
+            "???",
+            "KEK",
+            "UNA ASI DIOSITO",
+            "Wwww",
+            "KEK",
+            "entonces soy inmortal",
+            "YO",
+            "Hasta que al fin se dignó a jugar",
+            "W muerte por kiki"
+          ]
+        },
+        {
+          "start": 22465,
+          "end": 22508,
+          "peak": 22490,
+          "peak_hms": "6:14:50",
+          "laugh_ratio": 0.27,
+          "start_hms": "6:14:25",
+          "end_hms": "6:15:08",
+          "score": 8.67,
+          "type": "risa",
+          "msgs_per_10s": 90,
+          "chat_sample": [
+            "YIPPIE",
+            "OOOO",
+            "JAKSJAKSJAS",
+            "OfCourse",
+            "LOL",
+            "Ajajaja",
+            "KEK",
+            "KEK ͏",
+            "KEK",
+            "BANGER",
+            "KEK",
+            "LOL"
+          ]
+        },
+        {
+          "start": 23235,
+          "end": 23278,
+          "peak": 23260,
+          "peak_hms": "6:27:40",
+          "laugh_ratio": 0.55,
+          "start_hms": "6:27:15",
+          "end_hms": "6:27:58",
+          "score": 12.53,
+          "type": "risa",
+          "msgs_per_10s": 112,
+          "chat_sample": [
+            "W",
+            "xdxdxdxdxdx",
+            "LMFAO",
+            "Jajajajja",
+            "KEK",
+            "KEK",
+            "KEK",
+            "JASDJASJDASJDJSASADJASJDASDJJAJDSA",
+            "KEK ͏",
+            "JAJAJAJAJAJA",
+            "JAJAJAJAJAJAJA",
+            "perdón CAUGHT"
+          ]
+        },
+        {
+          "start": 24245,
+          "end": 24288,
+          "peak": 24270,
+          "peak_hms": "6:44:30",
+          "laugh_ratio": 0.38,
+          "start_hms": "6:44:05",
+          "end_hms": "6:44:48",
+          "score": 9.57,
+          "type": "risa",
+          "msgs_per_10s": 109,
+          "chat_sample": [
+            "Jajajajajjjaa",
+            "JKLASDKJLADSJKLASDJLKADS",
+            "Hola chat, que a hecho hoy??",
+            "JAKSKJAJASJASK",
+            "KEK",
+            "JASDJSJDAJDSD",
+            "KEK",
+            "TIMING",
+            "Clober dile que guarde partida",
+            "LOL",
+            "KEK",
+            "KEK"
+          ]
+        },
+        {
+          "start": 25645,
+          "end": 25688,
+          "peak": 25670,
+          "peak_hms": "7:07:50",
+          "laugh_ratio": 0.46,
+          "start_hms": "7:07:25",
+          "end_hms": "7:08:08",
+          "score": 11.35,
+          "type": "risa",
+          "msgs_per_10s": 95,
+          "chat_sample": [
+            "KEK",
+            "KEK  JAJAJAJ",
+            "LOL ͏",
+            "JKASJAKJSAKSJ",
+            "JAJAJAAJAJJAAJJAJAJ",
+            "Pffttt ͏",
+            "KEK",
+            "JKSADJKASDJKDSA",
+            "JAJAJJAJAJAJAJAJJAJA",
+            "womans",
+            "KEK",
+            "ASKDKASKDAKSDKASKDKAKAAAAJAJAJAJJJA"
+          ]
+        },
+        {
+          "start": 28895,
+          "end": 28938,
+          "peak": 28920,
+          "peak_hms": "8:02:00",
+          "laugh_ratio": 0.45,
+          "start_hms": "8:01:35",
+          "end_hms": "8:02:18",
+          "score": 9.85,
+          "type": "risa",
+          "msgs_per_10s": 69,
+          "chat_sample": [
+            "malillo",
+            "?",
+            "KEK",
+            "jsajasjdajsjdasjdsajdsajjdsajdas",
+            "AJAJAJAJAJSDJF",
+            "LMFAO",
+            "No puedo con las contestaciones del puto Jason JAJAJAJ",
+            "KEK",
+            "LOL",
+            "ajjaajajajajaja",
+            "pero",
+            "LOL"
+          ]
+        }
+      ],
+      "viewer_clips": [
+        {
+          "title": "uy lucia",
+          "views": 2190,
+          "vod_offset": 25466,
+          "vod_offset_hms": "7:04:26",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/PiercingResourcefulKiwiYee-oa3a9durj3MGRFNi"
+        },
+        {
+          "title": "cagada viva",
+          "views": 1235,
+          "vod_offset": 23282,
+          "vod_offset_hms": "6:28:02",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/QuaintPoliteMarjoramBlargNaut-QaOZrhwcoHRr4DX8"
+        },
+        {
+          "title": "año",
+          "views": 863,
+          "vod_offset": 14779,
+          "vod_offset_hms": "4:06:19",
+          "duration": 6.1,
+          "url": "https://www.twitch.tv/illojuan/clip/MoldyEphemeralCatOneHand-yg9aVHqsLBjEgmYZ"
+        },
+        {
+          "title": "pedete",
+          "views": 730,
+          "vod_offset": 6748,
+          "vod_offset_hms": "1:52:28",
+          "duration": 6.9,
+          "url": "https://www.twitch.tv/illojuan/clip/PunchyBusyPhoneStrawBeary-89Egz7Ua_SS6q_nZ"
+        },
+        {
+          "title": "joer lucia",
+          "views": 570,
+          "vod_offset": 25690,
+          "vod_offset_hms": "7:08:10",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/GrossAstuteOkapiMikeHogu-wGPC5ztZn5EoBEo7"
+        },
+        {
+          "title": "??",
+          "views": 455,
+          "vod_offset": 25438,
+          "vod_offset_hms": "7:03:58",
+          "duration": 12.2,
+          "url": "https://www.twitch.tv/illojuan/clip/SucculentUnusualPlumberVoHiYo-sEHejUUQrQ74MT9l"
+        },
+        {
+          "title": "conejito uwu",
+          "views": 434,
+          "vod_offset": 3907,
+          "vod_offset_hms": "1:05:07",
+          "duration": 5,
+          "url": "https://www.twitch.tv/illojuan/clip/SolidCrispyPenguinCopyThis-AFlkeZ_-6xquRfrr"
+        },
+        {
+          "title": "porque odias a jason?",
+          "views": 407,
+          "vod_offset": 24300,
+          "vod_offset_hms": "6:45:00",
+          "duration": 36.4,
+          "url": "https://www.twitch.tv/illojuan/clip/SaltyThirstyQueleaTBTacoLeft-KokUpPZA1mzvOnKs"
+        },
+        {
+          "title": "toma",
+          "views": 324,
+          "vod_offset": 9589,
+          "vod_offset_hms": "2:39:49",
+          "duration": 9.5,
+          "url": "https://www.twitch.tv/illojuan/clip/ImpossibleSplendidDolphinKeyboardCat-9RGROgnhI_wgLWoq"
+        },
+        {
+          "title": "13 Anos",
+          "views": 307,
+          "vod_offset": 24834,
+          "vod_offset_hms": "6:53:54",
+          "duration": 15.5,
+          "url": "https://www.twitch.tv/illojuan/clip/QuaintFrozenParrotKAPOW-go0SENX1SSfl08Pz"
+        },
+        {
+          "title": "esa frase me ha tocao",
+          "views": 268,
+          "vod_offset": 3759,
+          "vod_offset_hms": "1:02:39",
+          "duration": 14.3,
+          "url": "https://www.twitch.tv/illojuan/clip/OddEnticingChamoisMikeHogu-Nd5WSDSTDGFX8Wj-"
+        },
+        {
+          "title": "Zustito",
+          "views": 248,
+          "vod_offset": 23260,
+          "vod_offset_hms": "6:27:40",
+          "duration": 10.2,
+          "url": "https://www.twitch.tv/illojuan/clip/SpeedyConcernedStaplePicoMause-7Qyd6Tgl6A7XeW5-"
+        },
+        {
+          "title": "caca",
+          "views": 218,
+          "vod_offset": 21440,
+          "vod_offset_hms": "5:57:20",
+          "duration": 5,
+          "url": "https://www.twitch.tv/illojuan/clip/DepressedAffluentLaptopAMPTropPunch-43_EBIXoqkEMO2Ch"
+        },
+        {
+          "title": "lucía?",
+          "views": 205,
+          "vod_offset": 25666,
+          "vod_offset_hms": "7:07:46",
+          "duration": 6.1,
+          "url": "https://www.twitch.tv/illojuan/clip/ApatheticStrangeGarlicSuperVinlin-V5Hws6GAfuk975jA"
+        },
+        {
+          "title": "jason lego",
+          "views": 198,
+          "vod_offset": 24826,
+          "vod_offset_hms": "6:53:46",
+          "duration": 7.5,
+          "url": "https://www.twitch.tv/illojuan/clip/EphemeralShyTomatoArgieB8-wqI0C0vIzJdvQt6s"
+        }
+      ]
+    }
+  ]
 }
