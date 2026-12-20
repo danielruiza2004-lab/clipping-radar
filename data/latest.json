@@ -1,5 +1,356 @@
 {
-  "generated_at": "2026-12-19T09:35:36.147181+00:00",
-  "since": "2026-12-18T03:35:36.147181+00:00",
-  "vods": []
+  "generated_at": "2026-12-20T09:41:56.998505+00:00",
+  "since": "2026-12-19T03:41:56.998505+00:00",
+  "vods": [
+    {
+      "channel": "illojuan",
+      "display_name": "IlloJuan",
+      "lang": "es",
+      "vod_id": "2963055647",
+      "vod_url": "https://www.twitch.tv/videos/2963055647",
+      "title": "100K RECAUDADOS 🥰 DÍA 13 EN LEÓNIDA 🦩 50% DEL JUEGO 🥀 MAÑANA ME LO PASO 👌 - Grand Theft Auto VI #13",
+      "game": "Just Chatting",
+      "created_at": "2026-12-19T14:05:36Z",
+      "length_seconds": 22620,
+      "length_hms": "6:17:00",
+      "gta_ranges": [
+        {
+          "start_hms": "1:31:04",
+          "end_hms": "6:17:00"
+        }
+      ],
+      "chat_peaks": [
+        {
+          "start": 7175,
+          "end": 7218,
+          "peak": 7200,
+          "peak_hms": "2:00:00",
+          "laugh_ratio": 0.0,
+          "start_hms": "1:59:35",
+          "end_hms": "2:00:18",
+          "score": 14.7,
+          "type": "hype",
+          "msgs_per_10s": 82,
+          "chat_sample": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W",
+            "W",
+            "W",
+            "W",
+            "w",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "start": 9485,
+          "end": 9528,
+          "peak": 9510,
+          "peak_hms": "2:38:30",
+          "laugh_ratio": 0.43,
+          "start_hms": "2:38:05",
+          "end_hms": "2:38:48",
+          "score": 8.75,
+          "type": "risa",
+          "msgs_per_10s": 90,
+          "chat_sample": [
+            "LOL JSKA",
+            "AJWSJJAJJJA",
+            "KEK ͏",
+            "Jajssjanjaa",
+            "JARVIS ͏",
+            "illojuanKEKW illojuanKEKW illojuanKEKW illojuanKEKW illojuanKEKW illojuanKEKW",
+            "KEK",
+            "KEK",
+            "AJAJJAJAJAA",
+            "LOL ͏",
+            "JASJDAJSDJASDJA",
+            "AJJAJAJAJA"
+          ]
+        },
+        {
+          "start": 9965,
+          "end": 10008,
+          "peak": 9990,
+          "peak_hms": "2:46:30",
+          "laugh_ratio": 0.05,
+          "start_hms": "2:46:05",
+          "end_hms": "2:46:48",
+          "score": 6.62,
+          "type": "hype",
+          "msgs_per_10s": 58,
+          "chat_sample": [
+            "vvvbv",
+            "o7",
+            "D:",
+            "como",
+            "HERMANO",
+            "o7",
+            "speedScared",
+            "muelto",
+            "Instantaneo jajaja",
+            "o7",
+            "huh",
+            "o7"
+          ]
+        },
+        {
+          "start": 10555,
+          "end": 10598,
+          "peak": 10580,
+          "peak_hms": "2:56:20",
+          "laugh_ratio": 0.35,
+          "start_hms": "2:55:55",
+          "end_hms": "2:56:38",
+          "score": 7.71,
+          "type": "risa",
+          "msgs_per_10s": 69,
+          "chat_sample": [
+            "KEK",
+            "Pffttt",
+            "KEK",
+            "JAJAJAJ",
+            "KEK",
+            "o7",
+            "Dislexiada",
+            "LOL",
+            "KEK",
+            "LMFAO",
+            "KEK",
+            "Pffttt ͏"
+          ]
+        },
+        {
+          "start": 14565,
+          "end": 14608,
+          "peak": 14590,
+          "peak_hms": "4:03:10",
+          "laugh_ratio": 0.37,
+          "start_hms": "4:02:45",
+          "end_hms": "4:03:28",
+          "score": 7.62,
+          "type": "risa",
+          "msgs_per_10s": 59,
+          "chat_sample": [
+            "BANGER ͏",
+            "Papure ͏",
+            "Papure 󠀀",
+            "kneTwerk",
+            "BANGER",
+            "BANGER ͏",
+            "BANGER",
+            "si hombre....",
+            "Evento del Fortnite",
+            "por la cara xddddd",
+            "LOL",
+            "Jason el pobre está como pez fuera del agua KEK"
+          ]
+        },
+        {
+          "start": 15075,
+          "end": 15118,
+          "peak": 15100,
+          "peak_hms": "4:11:40",
+          "laugh_ratio": 0.02,
+          "start_hms": "4:11:15",
+          "end_hms": "4:11:58",
+          "score": 7.91,
+          "type": "hype",
+          "msgs_per_10s": 46,
+          "chat_sample": [
+            "la amiga de jason?",
+            "uuuuuuu",
+            "o7",
+            "o7",
+            "o7",
+            "Sisi",
+            "o7",
+            "amiga de jason",
+            "o7",
+            "o7",
+            "o7",
+            "o7"
+          ]
+        },
+        {
+          "start": 19765,
+          "end": 19808,
+          "peak": 19790,
+          "peak_hms": "5:29:50",
+          "laugh_ratio": 0.02,
+          "start_hms": "5:29:25",
+          "end_hms": "5:30:08",
+          "score": 10.21,
+          "type": "hype",
+          "msgs_per_10s": 66,
+          "chat_sample": [
+            "W",
+            "LOL",
+            "W",
+            "W",
+            "W",
+            "W",
+            "que grande coño",
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "start": 20365,
+          "end": 20408,
+          "peak": 20390,
+          "peak_hms": "5:39:50",
+          "laugh_ratio": 0.16,
+          "start_hms": "5:39:25",
+          "end_hms": "5:40:08",
+          "score": 7.38,
+          "type": "risa",
+          "msgs_per_10s": 105,
+          "chat_sample": [
+            "L rockstar",
+            "rompe las cajas juan",
+            "Dispara esta cerrado",
+            "KEK",
+            "DISPARALE @IlloJuan",
+            "WTF",
+            "KEK",
+            "JKASDJKASJKA",
+            "Cinema",
+            "jdjasjdasda",
+            "KEK",
+            "Dispara"
+          ]
+        }
+      ],
+      "viewer_clips": [
+        {
+          "title": "papure",
+          "views": 4588,
+          "vod_offset": 4852,
+          "vod_offset_hms": "1:20:52",
+          "duration": 18.5,
+          "url": "https://www.twitch.tv/illojuan/clip/FaintProductiveSandwichBigBrother-dlpY4IkMgejgZ908"
+        },
+        {
+          "title": "PAPURE",
+          "views": 1436,
+          "vod_offset": 4846,
+          "vod_offset_hms": "1:20:46",
+          "duration": 10.4,
+          "url": "https://www.twitch.tv/illojuan/clip/SpoopyDarlingRadishKappaRoss-nHvxXFIYDj6Ayf7i"
+        },
+        {
+          "title": "holaa",
+          "views": 472,
+          "vod_offset": 19423,
+          "vod_offset_hms": "5:23:43",
+          "duration": 11.8,
+          "url": "https://www.twitch.tv/illojuan/clip/AlluringConfidentAlbatrossResidentSleeper-5dcUqmDkM6C4cy6e"
+        },
+        {
+          "title": "papure",
+          "views": 350,
+          "vod_offset": 4862,
+          "vod_offset_hms": "1:21:02",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/SoftMoistSowLitFam-1VuG0LpeZMz09PMC"
+        },
+        {
+          "title": "esta moto es dios eh",
+          "views": 234,
+          "vod_offset": 7455,
+          "vod_offset_hms": "2:04:15",
+          "duration": 6.8,
+          "url": "https://www.twitch.tv/illojuan/clip/FunApatheticTubersSeemsGood-b-rmy1Ya1ajSldOn"
+        },
+        {
+          "title": "que pasa lu?",
+          "views": 219,
+          "vod_offset": 7531,
+          "vod_offset_hms": "2:05:31",
+          "duration": 5,
+          "url": "https://www.twitch.tv/illojuan/clip/RespectfulDullFinchRickroll-_3YCsXj-ex7OowYX"
+        },
+        {
+          "title": "Si me giro...",
+          "views": 202,
+          "vod_offset": 8469,
+          "vod_offset_hms": "2:21:09",
+          "duration": 13.2,
+          "url": "https://www.twitch.tv/illojuan/clip/TenderRamshackleGaurPastaThat-1a2dpoLgB6GIYPx3"
+        },
+        {
+          "title": "Rockstar donde esta el asa de la radio",
+          "views": 179,
+          "vod_offset": 14589,
+          "vod_offset_hms": "4:03:09",
+          "duration": 5,
+          "url": "https://www.twitch.tv/illojuan/clip/AgreeablePiercingBobaYouWHY-e57_c4uMB0ERoU-q"
+        },
+        {
+          "title": "no puedo volver a pisar fuengirola (no he ido en mi vida)",
+          "views": 50,
+          "vod_offset": 15779,
+          "vod_offset_hms": "4:22:59",
+          "duration": 24.6,
+          "url": "https://www.twitch.tv/illojuan/clip/HelpfulCrypticAlmondFunRun-AdLc48mdXzhwR1nD"
+        },
+        {
+          "title": "JAJAJAJA",
+          "views": 36,
+          "vod_offset": 3984,
+          "vod_offset_hms": "1:06:24",
+          "duration": 27.1,
+          "url": "https://www.twitch.tv/illojuan/clip/SmoggyLittleWatermelonOhMyDog-NF_yOCjmDmpDQL2e"
+        },
+        {
+          "title": "HAHAHAHA",
+          "views": 34,
+          "vod_offset": 2094,
+          "vod_offset_hms": "0:34:54",
+          "duration": 23.2,
+          "url": "https://www.twitch.tv/illojuan/clip/WealthySquareEyeballKappaPride-w3YrUiOGJMfzsQOP"
+        },
+        {
+          "title": "Parola",
+          "views": 28,
+          "vod_offset": 4550,
+          "vod_offset_hms": "1:15:50",
+          "duration": 25.8,
+          "url": "https://www.twitch.tv/illojuan/clip/TrustworthyAntediluvianDuckAsianGlow-xFEXJsUdLC3DOh2z"
+        },
+        {
+          "title": "grande bruno",
+          "views": 28,
+          "vod_offset": 3932,
+          "vod_offset_hms": "1:05:32",
+          "duration": 12.9,
+          "url": "https://www.twitch.tv/illojuan/clip/JazzyProductiveZucchiniStinkyCheese-4MrAiMIhf_99Zp8J"
+        },
+        {
+          "title": "09/12",
+          "views": 26,
+          "vod_offset": 9548,
+          "vod_offset_hms": "2:39:08",
+          "duration": 60,
+          "url": "https://www.twitch.tv/illojuan/clip/ThankfulChillyNigiriKAPOW-yfMRbGfPos4FZONO"
+        },
+        {
+          "title": "100K RECAUDADOS 🥰 DÍA 13 EN LEÓNIDA 🦩 50% DEL JUEGO 🥀 MAÑANA ME LO PASO 👌 - Grand Theft Auto VI #13",
+          "views": 25,
+          "vod_offset": 2504,
+          "vod_offset_hms": "0:41:44",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/CarefulTameBarracudaMrDestructoid-ySiYudlW2tKX8r4-"
+        }
+      ]
+    }
+  ]
 }
