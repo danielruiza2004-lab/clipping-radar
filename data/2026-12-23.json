@@ -1,0 +1,356 @@
+{
+  "generated_at": "2026-12-23T10:45:15.215253+00:00",
+  "since": "2026-12-22T04:45:15.215253+00:00",
+  "vods": [
+    {
+      "channel": "illojuan",
+      "display_name": "IlloJuan",
+      "lang": "es",
+      "vod_id": "2965961011",
+      "vod_url": "https://www.twitch.tv/videos/2965961011",
+      "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
+      "game": "Grand Theft Auto VI",
+      "created_at": "2026-12-22T17:09:01Z",
+      "length_seconds": 29820,
+      "length_hms": "8:17:00",
+      "gta_ranges": [
+        {
+          "start_hms": "0:00:00",
+          "end_hms": "8:17:00"
+        }
+      ],
+      "chat_peaks": [
+        {
+          "start": 1365,
+          "end": 1408,
+          "peak": 1390,
+          "peak_hms": "0:23:10",
+          "laugh_ratio": 0.0,
+          "start_hms": "0:22:45",
+          "end_hms": "0:23:28",
+          "score": 6.63,
+          "type": "hype",
+          "msgs_per_10s": 88,
+          "chat_sample": [
+            "Noooo con pelito mejor",
+            "OOOO",
+            "OOOO",
+            "W",
+            "W oleee",
+            "Drake",
+            "W",
+            "Drake",
+            "W",
+            "OOOO",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "start": 15155,
+          "end": 15198,
+          "peak": 15180,
+          "peak_hms": "4:13:00",
+          "laugh_ratio": 0.51,
+          "start_hms": "4:12:35",
+          "end_hms": "4:13:18",
+          "score": 8.3,
+          "type": "risa",
+          "msgs_per_10s": 102,
+          "chat_sample": [
+            "KEK",
+            "JDKSAHJSDKADAS",
+            "KEK",
+            "LOL",
+            "KEK",
+            "JASJASJA",
+            "KEK",
+            "Xddd",
+            "LOL LOL LOL LOL LOL LOL",
+            "JAJAJAJAJAJA",
+            "terapia de pareja",
+            "JAJAJAJ"
+          ]
+        },
+        {
+          "start": 15665,
+          "end": 15708,
+          "peak": 15690,
+          "peak_hms": "4:21:30",
+          "laugh_ratio": 0.39,
+          "start_hms": "4:21:05",
+          "end_hms": "4:21:48",
+          "score": 7.94,
+          "type": "risa",
+          "msgs_per_10s": 96,
+          "chat_sample": [
+            "KEK",
+            "KEK",
+            "xd",
+            "KEK",
+            "Doble o nada o caquita ?",
+            "KEK",
+            "JAKSJAKJASK",
+            "XDDDDDDDDDDDDD",
+            "KEK",
+            "Jajajajaja",
+            "LMFAO",
+            "KEK"
+          ]
+        },
+        {
+          "start": 16715,
+          "end": 16758,
+          "peak": 16740,
+          "peak_hms": "4:39:00",
+          "laugh_ratio": 0.2,
+          "start_hms": "4:38:35",
+          "end_hms": "4:39:18",
+          "score": 7.33,
+          "type": "risa",
+          "msgs_per_10s": 109,
+          "chat_sample": [
+            "Chupalaaaaa",
+            "noooooooooooo",
+            "OOOO no jodas KEK",
+            "PREMIO W",
+            " Ha ganado \"Juan\" Paggi 43.92% de la gente ha acertado, 67601563 puntos se van a repartir entre 1262 usuarios vinceMoney",
+            "JAJAJJJAJ",
+            "JAJAJJAJAJ",
+            "HJSAJHSAHJHJSA",
+            "OOOO",
+            "QUEEEE",
+            "QUEEEEEE",
+            "JAJAJAJAJAJAJA"
+          ]
+        },
+        {
+          "start": 19525,
+          "end": 19568,
+          "peak": 19550,
+          "peak_hms": "5:25:50",
+          "laugh_ratio": 0.39,
+          "start_hms": "5:25:25",
+          "end_hms": "5:26:08",
+          "score": 10.25,
+          "type": "risa",
+          "msgs_per_10s": 106,
+          "chat_sample": [
+            "JAJAJAJAJAJAJAJA",
+            "hit",
+            "era ella",
+            "vivia",
+            "kajskajskajsa",
+            "KEK",
+            "Bob Ross",
+            "vivia",
+            "KEK",
+            "JAJAJAJAJJJAJAJA",
+            "AJAJAJAJAJAJA",
+            "Jaja"
+          ]
+        },
+        {
+          "start": 20845,
+          "end": 20888,
+          "peak": 20870,
+          "peak_hms": "5:47:50",
+          "laugh_ratio": 0.49,
+          "start_hms": "5:47:25",
+          "end_hms": "5:48:08",
+          "score": 8.29,
+          "type": "risa",
+          "msgs_per_10s": 69,
+          "chat_sample": [
+            "KEK ͏",
+            "KEKW ͏",
+            "PHEW",
+            "JAJAJAKAJSKDJFKA",
+            "kek",
+            "JJAJA",
+            "KEK",
+            "KEK",
+            "KEK",
+            "AJJAJAJA",
+            "JAJAAJAJ",
+            "KEK"
+          ]
+        },
+        {
+          "start": 27845,
+          "end": 27888,
+          "peak": 27870,
+          "peak_hms": "7:44:30",
+          "laugh_ratio": 0.37,
+          "start_hms": "7:44:05",
+          "end_hms": "7:44:48",
+          "score": 10.14,
+          "type": "risa",
+          "msgs_per_10s": 84,
+          "chat_sample": [
+            "MomoPls",
+            "Fue a comprarse un burrito de le tiempk",
+            "eso veo",
+            "me hizo lo mismo a mi JAJAJAJA",
+            "JAJJ",
+            "jajaja como te puede pasar tantas cosas wan jajaja",
+            "KEK",
+            "LOL",
+            "jaajajajajaj",
+            "Se caga",
+            "JaSON Clap tism",
+            "YO Por ahi No es JASOOON"
+          ]
+        },
+        {
+          "start": 29425,
+          "end": 29468,
+          "peak": 29450,
+          "peak_hms": "8:10:50",
+          "laugh_ratio": 0.2,
+          "start_hms": "8:10:25",
+          "end_hms": "8:11:08",
+          "score": 7.49,
+          "type": "risa",
+          "msgs_per_10s": 69,
+          "chat_sample": [
+            "KEK  ͏",
+            "KEK",
+            "SAJ",
+            "pues con la otra mano",
+            "cambia de manooo",
+            "LMFAO",
+            "o7",
+            "AGUANTAAA AAAA",
+            "con la otra mano juan",
+            "o7",
+            "KEK",
+            "SAJ"
+          ]
+        }
+      ],
+      "viewer_clips": [
+        {
+          "title": "cómo?",
+          "views": 1457,
+          "vod_offset": 15229,
+          "vod_offset_hms": "4:13:49",
+          "duration": 11.3,
+          "url": "https://www.twitch.tv/illojuan/clip/LazyDeliciousCoyoteFunRun-laTqtuxr3e7T_c2g"
+        },
+        {
+          "title": "esquivada épica",
+          "views": 594,
+          "vod_offset": 14652,
+          "vod_offset_hms": "4:04:12",
+          "duration": 14.7,
+          "url": "https://www.twitch.tv/illojuan/clip/SmilingIntelligentChickpeaAMPTropPunch-3h2Gz6EVQ0rOU7NS"
+        },
+        {
+          "title": "chatgpt furry",
+          "views": 349,
+          "vod_offset": 6326,
+          "vod_offset_hms": "1:45:26",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/AssiduousHyperCroquetteDAESuppy-cQAlI-LlkH0ig1hC"
+        },
+        {
+          "title": "PERRO",
+          "views": 282,
+          "vod_offset": 10338,
+          "vod_offset_hms": "2:52:18",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/KnottyExcitedAyeayeSMOrc-Zl7lAVjJIn5cSOZX"
+        },
+        {
+          "title": "ghost",
+          "views": 263,
+          "vod_offset": 17860,
+          "vod_offset_hms": "4:57:40",
+          "duration": 12.4,
+          "url": "https://www.twitch.tv/illojuan/clip/DepressedBadFennelTBTacoLeft-ynBEc0SqtZuCrUGq"
+        },
+        {
+          "title": "Y ESE COCHE?",
+          "views": 186,
+          "vod_offset": 29116,
+          "vod_offset_hms": "8:05:16",
+          "duration": 6.4,
+          "url": "https://www.twitch.tv/illojuan/clip/SlipperyRudeMochaPicoMause-GTN3wno3pApezMnV"
+        },
+        {
+          "title": "frutinovelas",
+          "views": 142,
+          "vod_offset": 4912,
+          "vod_offset_hms": "1:21:52",
+          "duration": 50,
+          "url": "https://www.twitch.tv/illojuan/clip/BraveSolidFriesGrammarKing-1d9MNhDl864y3e3U"
+        },
+        {
+          "title": "HULK ROJO GOTY",
+          "views": 105,
+          "vod_offset": 20462,
+          "vod_offset_hms": "5:41:02",
+          "duration": 60,
+          "url": "https://www.twitch.tv/illojuan/clip/TenaciousAdorableAardvarkHotPokket-n-qljpgoW3Xqq_b7"
+        },
+        {
+          "title": "nose",
+          "views": 94,
+          "vod_offset": 2422,
+          "vod_offset_hms": "0:40:22",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/EnticingSeductiveAlligatorPermaSmug-eVzhvWfyT22GAAay"
+        },
+        {
+          "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
+          "views": 64,
+          "vod_offset": 28738,
+          "vod_offset_hms": "7:58:58",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/AmorphousRamshackleStarlingTheTarFu-ODHaEJ0smR_2n6RF"
+        },
+        {
+          "title": "inteligencia artificial",
+          "views": 62,
+          "vod_offset": 4452,
+          "vod_offset_hms": "1:14:12",
+          "duration": 49,
+          "url": "https://www.twitch.tv/illojuan/clip/TameSuccessfulCodDansGame-Jk1cpwQ-ldVD7tdd"
+        },
+        {
+          "title": "ia3",
+          "views": 56,
+          "vod_offset": 6139,
+          "vod_offset_hms": "1:42:19",
+          "duration": 51.4,
+          "url": "https://www.twitch.tv/illojuan/clip/ExuberantSilkyLasagnaMVGame-zdbEqZo5NJQAnsSL"
+        },
+        {
+          "title": "ia",
+          "views": 35,
+          "vod_offset": 5200,
+          "vod_offset_hms": "1:26:40",
+          "duration": 13.9,
+          "url": "https://www.twitch.tv/illojuan/clip/FrozenDullRadishHassaanChop-uzrQxeCZSpBiPaRA"
+        },
+        {
+          "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
+          "views": 35,
+          "vod_offset": 28668,
+          "vod_offset_hms": "7:57:48",
+          "duration": 30,
+          "url": "https://www.twitch.tv/illojuan/clip/ProductiveAltruisticArugulaTooSpicy-Jc34ud7coqk6olvF"
+        },
+        {
+          "title": "rsa",
+          "views": 32,
+          "vod_offset": 3840,
+          "vod_offset_hms": "1:04:00",
+          "duration": 60,
+          "url": "https://www.twitch.tv/illojuan/clip/UnusualGloriousWallabyMVGame-K4_oPToUh5zLkDca"
+        }
+      ]
+    }
+  ]
+}
